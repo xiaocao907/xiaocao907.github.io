@@ -57,8 +57,8 @@ window.NAV_DATA = {
       "updated": "2026-12-19",
       "health": {
         "status": "ok",
-        "lastChecked": "2026-12-14",
-        "detail": "HTTP 200 · 2026-12-14 23:23 CST"
+        "lastChecked": "2026-12-21",
+        "detail": "HTTP 200 · 2026-12-21 14:02 CST"
       }
     },
     {
@@ -80,7 +80,12 @@ window.NAV_DATA = {
       "status": "online",
       "featured": false,
       "updated": "2026-12-17",
-      "note": ""
+      "note": "",
+      "health": {
+        "status": "ok",
+        "lastChecked": "2026-12-21",
+        "detail": "HTTP 200 · 2026-12-21 14:02 CST"
+      }
     },
     {
       "id": "oem-lead-workbench",
@@ -100,7 +105,12 @@ window.NAV_DATA = {
       "status": "online",
       "featured": false,
       "updated": "2026-12-19",
-      "note": ""
+      "note": "",
+      "health": {
+        "status": "ok",
+        "lastChecked": "2026-12-21",
+        "detail": "HTTP 200 · 2026-12-21 14:02 CST"
+      }
     }
   ],
   "changelog": [
