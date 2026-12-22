@@ -13,5 +13,5 @@
  * ============================================================
  */
 window.NAV_ACCOUNTS = [
-  { username: 'chumei888', password: 'gzchumei123' }
+  { username: 'chumei888', password: 'chumei123' }
 ];
