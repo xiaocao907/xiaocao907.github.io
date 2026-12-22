@@ -3,6 +3,12 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <!-- 安全加固（meta 形式：GitHub Pages 无法配置 HTTP 响应头，故用等价 meta 补齐实际防护）
+       注意：X-Frame-Options / X-Content-Type-Options 无 meta 等价物，只能靠服务端响应头。 -->
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self' data:; connect-src 'self'; object-src 'none'; base-uri 'self'; form-action 'self'">
+  <meta name="referrer" content="strict-origin-when-cross-origin">
+  <meta http-equiv="Permissions-Policy" content="camera=(), microphone=(), geolocation=(), payment=(), usb=(), magnetometer=(), gyroscope=(), accelerometer=(), fullscreen=(self)">
   <meta name="description" content="广州储美内部员工专用工具箱 —— 汇总内部常用的功能型工具，支持搜索、分类与状态筛选，帮助同事快速找到需要的工具。">
   <meta name="color-scheme" content="dark light">
   <meta name="theme-color" content="#f5f7fc">
