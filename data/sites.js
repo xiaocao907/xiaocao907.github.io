@@ -57,8 +57,8 @@ window.NAV_DATA = {
       "updated": "2026-12-19",
       "health": {
         "status": "ok",
-        "lastChecked": "2026-12-21",
-        "detail": "HTTP 200 · 2026-12-21 14:58 CST"
+        "lastChecked": "2026-12-28",
+        "detail": "HTTP 200 · 2026-12-28 15:50 CST"
       }
     },
     {
@@ -83,8 +83,8 @@ window.NAV_DATA = {
       "note": "",
       "health": {
         "status": "ok",
-        "lastChecked": "2026-12-21",
-        "detail": "HTTP 200 · 2026-12-21 14:58 CST"
+        "lastChecked": "2026-12-28",
+        "detail": "HTTP 200 · 2026-12-28 15:50 CST"
       }
     },
     {
@@ -108,8 +108,8 @@ window.NAV_DATA = {
       "note": "",
       "health": {
         "status": "ok",
-        "lastChecked": "2026-12-21",
-        "detail": "HTTP 200 · 2026-12-21 14:58 CST"
+        "lastChecked": "2026-12-28",
+        "detail": "HTTP 200 · 2026-12-28 15:50 CST"
       }
     }
   ],
